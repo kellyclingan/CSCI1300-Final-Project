@@ -1,0 +1,14 @@
+Shorts|Blue|$20
+Shorts|Pink|$20
+Shorts|White|$20
+Shorts|Black|$20
+
+Shoes|Nike|$50
+Shoes|Adidas|$50
+Shoes|Jordans|$50
+
+Jersey|#1|$10
+Jersey|#6|$10
+Jersey|#21|$10
+Jersey|#33|$10
+Jersey|#16|$10

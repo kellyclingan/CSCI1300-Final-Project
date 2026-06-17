@@ -1,0 +1,4 @@
+1: Shorts|Blue
+2: Shorts|Pink
+3: Shorts|White
+4: Shorts|Black
